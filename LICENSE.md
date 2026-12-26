@@ -1,3 +1,16 @@
+## SECourses notice
+
+This repository is made to be only used by SECourses Patreon members.
+It must be used together with SECourses on Patreon:
+https://www.patreon.com/c/SECourses
+
+For any other use, ask me first through the About page of furkangozukara.com:
+https://furkangozukara.com/about/
+
+Original project: https://github.com/stefanprodan/AspNetCoreRateLimit (original text kept below unchanged).
+
+---
+
 The MIT License (MIT)
 
 Copyright (c) 2016 Stefan Prodan
